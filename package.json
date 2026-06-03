@@ -1,0 +1,25 @@
+{
+  "name": "portfolio-adama-nikiema",
+  "version": "1.0.0",
+  "description": "Portfolio interactif d'Adama Nikiema - Ingénieur Réseaux & Développeur Full-Stack",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8000 -o",
+    "dev": "npx live-server",
+    "build": "echo 'No build step required for static site'",
+    "deploy": "echo 'Deploy to your hosting provider'"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "networks",
+    "full-stack",
+    "adama",
+    "nikiema"
+  ],
+  "author": "Adama Nikiema",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

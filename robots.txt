@@ -1,0 +1,36 @@
+# Robots.txt for Portfolio Adama Nikiema
+
+# All robots
+User-agent: *
+Allow: /
+
+# Disallow specific paths (if needed)
+# Disallow: /private/
+# Disallow: /admin/
+
+# Crawl delay (in seconds)
+Crawl-delay: 1
+
+# Request rate (requests per second)
+Request-rate: 1/1
+
+# Sitemap location
+Sitemap: https://votre-domaine.com/sitemap.xml
+
+# Google specific
+User-agent: Googlebot
+Allow: /
+
+# Bing specific
+User-agent: Bingbot
+Allow: /
+
+# Disallow bad bots
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
