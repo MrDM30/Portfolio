@@ -266,8 +266,12 @@ MIT License - Libre d'utilisation et modification
 
 ## 🙏 Crédits
 
-Créé avec ❤️ par Adama Nikiema
+Créé avec ❤️ pour Adama Nikiema
 
+Merci à :
+- Tailwind CSS pour le framework CSS
+- GSAP pour les animations
+- AOS pour les effets de scroll
 
 ---
 
